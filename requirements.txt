@@ -1,0 +1,4 @@
+pymongo
+tabulate
+matplotlib
+tqdm
